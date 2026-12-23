@@ -1,0 +1,15 @@
+{
+  "name": "gravia",
+  "displayName": "Gravia",
+  "version": "0.1.2",
+  "description": "Polymarket market data, wallet analytics and top-trader leaderboards from Gravia. Read-only remote MCP server, no API key.",
+  "author": { "name": "Gravia", "email": "team@graviahq.com", "url": "https://gravia.trade" },
+  "homepage": "https://docs.gravia.trade/mcp-docs",
+  "repository": "https://github.com/gravia-ai/gravia-cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": ["polymarket", "prediction-markets", "wallet-analytics", "trading", "crypto", "mcp"],
+  "category": "Finance",
+  "tags": ["polymarket", "prediction-markets", "analytics"],
+  "mcpServers": "./mcp.json"
+}

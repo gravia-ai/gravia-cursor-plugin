@@ -1,0 +1,8 @@
+{
+  "name": "gravia",
+  "owner": { "name": "Gravia", "email": "team@graviahq.com" },
+  "metadata": { "description": "Gravia plugin for Cursor", "version": "0.1.2" },
+  "plugins": [
+    { "name": "gravia", "source": "./", "description": "Polymarket market data, wallet analytics and top-trader leaderboards from Gravia." }
+  ]
+}

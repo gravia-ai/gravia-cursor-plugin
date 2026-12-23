@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "gravia": { "type": "http", "url": "https://gravia.trade/mcp" }
+  }
+}
